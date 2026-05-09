@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background: #faf8f4;
+  font-family: 'DM Sans', sans-serif;
+  color: #1a1f16;
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #e0d8cc; border-radius: 4px; }
+
+/* Input focus ring via JS inline styles — override browser default */
+input:focus, select:focus {
+  outline: none;
+  border-color: #c8a85a !important;
+  box-shadow: 0 0 0 3px rgba(200,168,90,0.15) !important;
+}
+
+/* Button hover states */
+button:hover {
+  opacity: 0.9;
+}
+
+/* Toast fade-in */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Transaction hover */
+div[style*="txItem"]:hover {
+  transform: translateX(3px);
+}
